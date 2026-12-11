@@ -366,8 +366,7 @@ git push origin main
 
 Documentación técnica estructurada para mantener la trazabilidad, seguridad y despliegue del proyecto web.
 
-Hablemos del Bullying integra información, participación estudiantil y
-herramientas de administración en un sitio web desarrollado con HTML,
+Hablemos del Bullying integra información, participación estudiantil y herramientas de administración en un sitio web desarrollado con HTML,
 CSS, PHP y MySQL. La encuesta permite recopilar percepciones sobre la
 convivencia escolar, mientras que el muro promueve mensajes de apoyo
 sujetos a moderación. El panel administrativo facilita la consulta de
@@ -375,3 +374,8 @@ respuestas y el control de las publicaciones. La implementación de
 validaciones, consultas preparadas, escape de salidas y controles de
 sesión contribuye a proteger la información y el funcionamiento del
 sitio.
+
+## Nota:
+El proyecto muestra el nombre *"Corvus Tecnhologies"* en la parte del pie de página (footer). Este nombre proviene de la empresa de desarrollo de software que se creó para el desarrollo de la página web que hicimos de proyecto con el maestro Octavio. 
+
+Otro detalle importante: para ingresar al área de administradores se optó por esconder el ingreso a la página. Este se encuentra en el pie de página del *index.php*. Para ingresar, solo de tiene que presionar la palabra **Corvus Tecnhologies** y te dirige al inicio de sesión para administradores.
