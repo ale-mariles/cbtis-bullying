@@ -1,0 +1,250 @@
+:root {
+    --verde-bosque: #244735;
+    --verde-oscuro: #183526;
+    --verde-salvia: #9eaf91;
+    --verde-claro: #D9DFD3;
+    --verde-suave: #E2E8E0;
+    --dorado: #c6a45c;
+    --dorado-claro: #e7d5a5;
+    --crema: #E7EBE4;
+    --blanco: #F0F2EC;
+    --texto: #34443a;
+    --texto-suave: #5F6E62;
+    --borde: #C7D0C4;
+    --tarjeta: #F0F2EC;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Kodchasan", sans-serif;
+    background: var(--crema);
+    color: var(--texto);
+    line-height: 1.7;
+}
+
+.encabezado {
+    background: var(--verde-oscuro);
+    color: var(--blanco);
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    border-bottom: 3px solid var(--dorado);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid var(--dorado);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.logo img:hover {
+    transform: rotate(-5deg) scale(1.05);
+    box-shadow: 0 0 15px #c6a45c55;
+}
+
+.logo h1 {
+    font-family: "Cinzel", serif;
+    font-size: 25px;
+    color: var(--dorado-claro);
+    line-height: 1.3;
+}
+
+.logo p {
+    color: #d3dfd0;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.navegacion ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navegacion a {
+    display: block;
+    text-decoration: none;
+    color: #D9DFD3;
+    font-size: 13px;
+    padding: 9px 13px;
+    border-radius: 25px;
+    transition: background 0.3s, color 0.3s, transform 0.3s;
+}
+
+.navegacion a:hover {
+    background: var(--dorado);
+    color: var(--verde-oscuro);
+    transform: translateY(-2px);
+}
+
+
+/* .encabezado {
+    background: #244735;
+    color: var(--blanco);
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.encabezado h1 {
+    font-family: 'Cinzel', serif;
+    color: var(--dorado-claro);
+    margin-bottom: 10px;
+} */
+
+.menu {
+    background: var(--dorado);
+    padding: 15px;
+    text-align: center;
+}
+
+.menu a {
+    color: var(--verde-bosque);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: var(--blanco);
+}
+
+.contenido {
+    width: 85%;
+    max-width: 900px;
+    margin: 35px auto;
+}
+
+section {
+    background: var(--blanco);
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #c6a45c;
+}
+
+h2 {
+    font-family: 'Cinzel', serif;
+    color: var(--verde-bosque);
+    margin-bottom: 12px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+.mensaje {
+    background: var(--verde-bosque);
+    color: var(--blanco);
+    text-align: center;
+    padding: 30px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.mensaje h2 {
+    color: var(--dorado-claro);
+}
+
+.pie-pagina {
+    background: var(--verde-oscuro);
+    color: var(--blanco);
+    padding: 45px 7% 25px;
+    border-top: 3px solid var(--dorado);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.pie-pagina h3 {
+    font-family: "Cinzel", serif;
+    color: var(--dorado-claro);
+    font-size: 26px;
+}
+
+.pie-pagina p {
+    color: #d3dfd0;
+    font-size: 13px;
+}
+
+.copyright {
+    margin-top: 25px;
+    font-size: 11px !important;
+    color: #aebca9 !important;
+}
+
+
+@media (max-width: 750px) {
+    .encabezado {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 5%;
+    }
+
+    .logo {
+        flex-direction: column;
+    }
+
+    .logo h1 {
+        font-size: 21px;
+    }
+
+    .navegacion ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+    }
+
+    .contenido {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .mensaje {
+        padding: 22px;
+    }
+
+    .pie-pagina {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px 7%;
+    }
+}
+
+@media (max-width: 480px) {
+    .navegacion a {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .menu a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+}
